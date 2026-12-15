@@ -1,11 +1,11 @@
 # ZED ZONE Mods — 《隔离区-丧尸末日生存》原创模组开源全集
 
 > **📢 毕业与全面开源公告（2026-12-16）**  
-> 本系列《隔离区》(ZED ZONE) 原创模组现已适配官方 **`V1.1.0`** 并正式封版。原作者 **夕月 (xiyue)** 接下来将专心投入原创独立游戏《星壁物语》的开发，现将名下 **全部 9 款原创模组源码与资产（含 5 款已发布工坊作品 + 4 款尚未上架的 WIP 原型模组）** 以及深度整理的 Unity IL2CPP 踩坑开发百科按 **MIT 协议** 全面开源！  
+> 本系列《隔离区》(ZED ZONE) 原创模组现已适配官方 **`V1.1.0`** 并正式封版。原作者 **夕月 (xiyue)** 接下来将专心投入原创独立游戏《星壁物语》的开发，现将名下 **全部 9 款原创模组源码与资产（含 5 款已发布工坊作品 + 4 款尚未上架的 WIP 原型模组）** 以及深度沉淀的 **《隔离区 IL2CPP 代码防坑大全》(`docs/ZEDZONE_FULL_CODE_PITFALLS.md`)** 与 **《模组开发避坑与架构宝典》(`docs/ZEDZONE_MOD_DEV_BIBLE.md`)** 按 **MIT 协议** 全面开源！  
 > 欢迎各位社区开发者、模组作者与玩家自由 Fork、学习、接力维护或二次创作。
 >
 > **📢 Open-Source & Sunset Notice (2026-12-16)**  
-> This ZED ZONE mod series has been updated for official game version **V1.1.0** and is now feature-complete. The author (**xiyue**) is moving on to develop an original indie game. All **9 original mods** (5 Workshop releases + 4 unfinished WIP prototypes) and the internal IL2CPP modding notes are now open-sourced under the **MIT License**. Community forks, fixes, and derivative works are warmly welcome!
+> This ZED ZONE mod series has been updated for official game version **V1.1.0** and is now feature-complete. The author (**xiyue**) is moving on to develop an original indie game. All **9 original mods** (5 Workshop releases + 4 unfinished WIP prototypes) along with our comprehensive **IL2CPP Modding Pitfalls Encyclopedia & Dev Bible (`docs/`)** are now open-sourced under the **MIT License**. Community forks, fixes, and derivative works are warmly welcome!
 
 ---
 
@@ -57,7 +57,7 @@ cd mods/ZedArsenal/src
 pwsh -NoProfile -ExecutionPolicy Bypass -File ./build_zed_arsenal.ps1
 ```
 
-编译产物会直接输出到 `<ZED_ZONE_DIR>\Mods\<ModName>\<ModName>.dll` 並自动同步已打包资产。
+编译产物会直接输出到 `<ZED_ZONE_DIR>\Mods\<ModName>\<ModName>.dll` 并自动同步已打包资产。
 
 ### `AETerminal` 的 `AE_HIDE_ME_AND_FIBER` 编译开关说明
 
@@ -71,10 +71,12 @@ pwsh -NoProfile -ExecutionPolicy Bypass -File ./mods/AETerminal/src/build_aeterm
 
 ---
 
-## 📚 开源文档与踩坑百科 / Developer Docs
+## 📚 开源文档与代码防坑大全 / IL2CPP Pitfalls & Developer Docs
 
-- [`docs/ZEDZONE_MOD_DEV_BIBLE.md`](docs/ZEDZONE_MOD_DEV_BIBLE.md) — **模组开发避坑与架构宝典**（木材 ID=0 陷阱、UI 懒加载锁死鼠标、IL2CPP `GUI.DrawTexture` 闪退、4 号独立二进制专线规范、原版暗黑琥珀 UI 色值表等 27 条实战铁律）
-- [`docs/ZEDZONE_FULL_CODE_PITFALLS.md`](docs/ZEDZONE_FULL_CODE_PITFALLS.md) — **《隔离区》IL2CPP 全源码深度扫雷百科全书**（12 章完整二进制钩子清单、禁用 `Nullable` 与 ICF 共享桩防雷表、联机/存档机制解析）
+开发《隔离区》(Unity 2023.1.18f1 IL2CPP) 模组时踩过的全部底层暗坑、官方 API 拼写误差与二进制钩子规范已全部整理收录如下：
+
+- [`docs/ZEDZONE_FULL_CODE_PITFALLS.md`](docs/ZEDZONE_FULL_CODE_PITFALLS.md) — **《隔离区》IL2CPP 代码防坑大全（约 762 KB · 12 章全源码深度扫雷百科全书）**：涵盖 89 个禁用 `Nullable` 补丁清单、官方拼写误差对照表、ICF 共享函数桩避坑、物体重量/炉温/电网/容器套娃红点机理及合法存档扩槽规则。
+- [`docs/ZEDZONE_MOD_DEV_BIBLE.md`](docs/ZEDZONE_MOD_DEV_BIBLE.md) — **《隔离区》模组开发避坑与架构宝典（约 52 KB）**：总结木材 ID=0 陷阱、UI 懒加载锁死鼠标、IL2CPP `GUI.DrawTexture` 闪退、4 号独立二进制专线规范、原版暗黑琥珀 UI 色值表等 27 条核心实战铁律。
 
 ---
 
