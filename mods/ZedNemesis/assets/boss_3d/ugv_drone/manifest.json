@@ -1,0 +1,31 @@
+{
+  "part_id": "ugv_drone",
+  "schema": "ZedNemesisBoss3D/v1",
+  "turret_pivot_bp": [
+    0.0,
+    -0.04,
+    0.74
+  ],
+  "muzzle_local_bp": [
+    0.0,
+    -1.18,
+    0.19
+  ],
+  "texture": "tex_ugv_iron.png",
+  "nodes": {
+    "chassis": "chassis.tmesh",
+    "turret": "turret.tmesh"
+  },
+  "stats": {
+    "chassis": {
+      "verts": 9960,
+      "tris": 3320,
+      "bytes": 358576
+    },
+    "turret": {
+      "verts": 2484,
+      "tris": 828,
+      "bytes": 89440
+    }
+  }
+}

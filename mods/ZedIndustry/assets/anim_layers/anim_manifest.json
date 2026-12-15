@@ -1,0 +1,235 @@
+{
+  "machine_crusher_washer": {
+    "type": "jaw_vibration",
+    "desc": "双颚藏于内腔背板与料斗前唇之间高频向下咬合(零重影零穿帮) + 橙黄警示灯条与碎石火星",
+    "layers": [
+      "anim_crusher_jaw.png",
+      "anim_crusher_front_frame.png",
+      "anim_crusher_glow.png"
+    ],
+    "jaw_amp_px": 2,
+    "base_clean": "anim_crusher_base_clean.png"
+  },
+  "machine_arc_furnace": {
+    "type": "electrode_arc",
+    "desc": "三电极从龙门顶梁后下压插入炉唇后(dy:0..+3px) + 白蓝电弧闪光 + 炉窗铁水暖光",
+    "layers": [
+      "anim_arc_electrodes.png",
+      "anim_arc_front_frame.png",
+      "anim_arc_glow.png"
+    ],
+    "electrode_amp_px": 3,
+    "base_clean": "anim_arc_base_clean.png"
+  },
+  "machine_hydraulic_press": {
+    "type": "hydraulic_slam",
+    "desc": "柱塞杆稳藏顶梁后伸出(-2..+3px) + T形重锤下砸砧台蹦火花(零重影零穿模)",
+    "layers": [
+      "anim_press_ram.png",
+      "anim_press_front_frame.png",
+      "anim_press_glow.png"
+    ],
+    "slam_px": 3,
+    "base_clean": "anim_press_base_clean.png"
+  },
+  "machine_chem_cracker": {
+    "type": "chem_bubble",
+    "desc": "视液管分馏液体藏于法兰套后冒泡翻涌(零漂移重影) + 左下球瓶催化剂原位微光脉动",
+    "layers": [
+      "anim_chem_liquid.png",
+      "anim_chem_front_frame.png",
+      "anim_chem_glow.png"
+    ],
+    "base_clean": "anim_chem_base_clean.png"
+  },
+  "machine_nuclear_reactor": {
+    "type": "reactor_cherenkov",
+    "desc": "契伦科夫冰蓝反应核心持续脉动 + 两侧冷蓝热交换栅格呼吸 + 顶部散热扇叶高速旋转",
+    "layers": [
+      "anim_reactor_fan_a.png",
+      "anim_reactor_fan_b.png",
+      "anim_reactor_glow.png"
+    ]
+  },
+  "machine_biotech_incubator": {
+    "type": "biotech_culture",
+    "desc": "活体突变标本在清洁营养液腔内上下呼吸起伏(±1.5px，零重影零出框) + 翠绿荧光",
+    "layers": [
+      "anim_biotech_chamber_bg.png",
+      "anim_biotech_specimen.png",
+      "anim_biotech_front_frame.png",
+      "anim_biotech_glow.png"
+    ],
+    "float_amp_px": 2
+  },
+  "machine_biomass_generator": {
+    "type": "biomass_piston",
+    "desc": "活塞藏于气缸套筒与外壳后抽动(停机不消失) + 飞轮低饱和旋转 + 炉火亮灯与冒烟",
+    "layers": [
+      "anim_biomass_piston.png",
+      "anim_biomass_front_frame.png",
+      "anim_biomass_wheel_a.png",
+      "anim_biomass_wheel_b.png",
+      "anim_biomass_glow.png"
+    ],
+    "piston_amp_px": 3,
+    "base_clean": "anim_biomass_base_clean.png"
+  },
+  "machine_auto_farm": {
+    "type": "auto_sprinkler",
+    "desc": "顶置黄铜滴灌喷头旋转切换 + 侧风阀运转 + 双喷嘴微水雾与农站状态指示灯",
+    "layers": [
+      "anim_autofarm_head_a.png",
+      "anim_autofarm_head_b.png",
+      "anim_autofarm_glow.png"
+    ]
+  },
+  "machine_water_pump": {
+    "type": "water_pump_reciprocating",
+    "desc": "中心抽水连杆藏于上下梁法兰后往复抽汲(停机保持实体) + 曲轴飞轮转动 + 压力表与水流微光",
+    "layers": [
+      "anim_pump_rod.png",
+      "anim_pump_front_frame.png",
+      "anim_pump_wheel_a.png",
+      "anim_pump_wheel_b.png",
+      "anim_pump_glow.png"
+    ],
+    "base_clean": "anim_pump_base_clean.png"
+  },
+  "machine_hydroponic_pod": {
+    "type": "hydroponic_grow",
+    "desc": "玻璃内三层水培菜苗被中心筋条与托架遮挡轻柔生长呼吸 + 全光谱生长灯带与营养气泡上升",
+    "layers": [
+      "anim_hydro_chamber_bg.png",
+      "anim_hydro_foliage.png",
+      "anim_hydro_front_frame.png",
+      "anim_hydro_glow.png"
+    ]
+  },
+  "machine_core_drill": {
+    "type": "rotary_core_drill",
+    "desc": "双相螺旋钻杆贯穿顶冠与中梁高速旋进岩层(保持透空井架零白边) + 顶灯与孔口火花",
+    "layers": [
+      "anim_coredrill_shaft_a.png",
+      "anim_coredrill_shaft_b.png",
+      "anim_coredrill_front_frame.png",
+      "anim_coredrill_glow.png"
+    ],
+    "base_clean": "anim_coredrill_base_clean.png"
+  },
+  "machine_deep_excavator": {
+    "type": "heavy_deep_excavator",
+    "desc": "高扭矩重型螺旋绞龙刃片双相深掘(贴合原轮廓零黑底) + 双顶警示灯与井口岩屑火花",
+    "layers": [
+      "anim_excavator_auger_a.png",
+      "anim_excavator_auger_b.png",
+      "anim_excavator_front_frame.png",
+      "anim_excavator_glow.png"
+    ],
+    "base_clean": "anim_excavator_base_clean.png"
+  },
+  "machine_logistics_hub": {
+    "type": "logistics_router",
+    "desc": "通用机械风中央分拣旋阀高速切换 + 顶环/双口青翠物流光点脉冲",
+    "layers": [
+      "anim_hub_valve_a.png",
+      "anim_hub_valve_b.png",
+      "anim_hub_glow.png"
+    ]
+  },
+  "machine_ammo_press": {
+    "type": "ammo_press_belt",
+    "desc": "冲压冲头上下锻压黄铜弹壳 + 成品穿甲弹带向右侧弹箱机械步进 + 压弹火花",
+    "layers": [
+      "anim_ammopress_ram.png",
+      "anim_ammopress_front_frame.png",
+      "anim_ammopress_belt_a.png",
+      "anim_ammopress_belt_b.png",
+      "anim_ammopress_glow.png"
+    ],
+    "base_clean": "anim_ammopress_base_clean.png"
+  },
+  "machine_turret_loader": {
+    "type": "turret_loader_feed",
+    "desc": "顶置炮台锁定传感器左右摆扫 + 供弹口黄铜弹链步进输送 + 充能/空弹壳回收状态灯",
+    "layers": [
+      "anim_tloader_radar_a.png",
+      "anim_tloader_radar_b.png",
+      "anim_tloader_belt_a.png",
+      "anim_tloader_belt_b.png",
+      "anim_tloader_front_frame.png",
+      "anim_tloader_glow.png"
+    ],
+    "base_clean": "anim_tloader_base_clean.png"
+  },
+  "machine_arsenal_cnc": {
+    "type": "cnc_gunsmith_mill",
+    "desc": "CNC 铣床主轴藏于顶盖后方在夹持步枪上方左右精雕走刀(停机保持实体在位) + 右侧绿屏诊断仪与加工火花",
+    "layers": [
+      "anim_cnc_spindle.png",
+      "anim_cnc_front_frame.png",
+      "anim_cnc_glow.png"
+    ],
+    "base_clean": "anim_cnc_base_clean.png"
+  },
+  "machine_rv_dock": {
+    "type": "rv_shore_dock",
+    "desc": "岸电柱蓄电液位栏与水压表双相跃迁(停机呈暗铁机械表盘) + 顶警示灯频闪与右水管青色水流脉冲",
+    "layers": [
+      "anim_rvdock_meter_a.png",
+      "anim_rvdock_meter_b.png",
+      "anim_rvdock_glow.png"
+    ]
+  },
+  "machine_master_console": {
+    "type": "console_glow",
+    "desc": "双CRT监控屏示波曲线与扫描条双相实时跳动 + 顶置通信天线红绿信号脉冲 + 机身绿光呼吸",
+    "layers": [
+      "anim_console_screen_a.png",
+      "anim_console_screen_b.png",
+      "anim_console_glow.png"
+    ]
+  },
+  "machine_gas_turbine": {
+    "type": "turbine_rotor",
+    "desc": "双相燃气涡轮高速旋转叶片 + 燃烧室琥珀热浪指示灯脉动",
+    "layers": [
+      "anim_turbine_rotor_a.png",
+      "anim_turbine_rotor_b.png",
+      "anim_turbine_glow.png"
+    ]
+  },
+  "machine_battery_t1": {
+    "type": "battery_storage",
+    "desc": "4段式铅酸蓄电柜垂直玻璃液位/电量灯柱 + 运行绿微光",
+    "layers": [
+      "anim_bat_t1_bar1.png",
+      "anim_bat_t1_bar2.png",
+      "anim_bat_t1_bar3.png",
+      "anim_bat_t1_bar4.png",
+      "anim_bat_t1_glow.png"
+    ]
+  },
+  "machine_battery_t2": {
+    "type": "battery_storage",
+    "desc": "4段式高压电容储能站中心视窗电量柱 + 视窗柔光晕",
+    "layers": [
+      "anim_bat_t2_bar1.png",
+      "anim_bat_t2_bar2.png",
+      "anim_bat_t2_bar3.png",
+      "anim_bat_t2_bar4.png",
+      "anim_bat_t2_glow.png"
+    ]
+  },
+  "machine_battery_t3": {
+    "type": "battery_storage",
+    "desc": "4段式超导电磁储能矩阵中心能量槽 + 超导环侧冷管青辉光",
+    "layers": [
+      "anim_bat_t3_bar1.png",
+      "anim_bat_t3_bar2.png",
+      "anim_bat_t3_bar3.png",
+      "anim_bat_t3_bar4.png",
+      "anim_bat_t3_glow.png"
+    ]
+  }
+}

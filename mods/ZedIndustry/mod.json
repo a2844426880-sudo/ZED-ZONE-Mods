@@ -1,0 +1,9 @@
+{
+  "id": "com.xiyue.zedzone.industry",
+  "name": "废土重工与生化矩阵 (ZedIndustry)",
+  "version": "1.1.2",
+  "author": "夕月小朋友 & 夕宝",
+  "description": "全景废土重工业、BIOTECH丧尸生化培育、三阶通用机械储能矩阵 × 双阶便携储能物品 × 废土手拉三色管网与滚轴传送带模组（v1.1.2）：根治物流管/传送带堵死无限堆叠与每帧全表寻路卡顿、改用后台线程异步紧凑存盘消灭定期顿卡、按需持久化已勘探或已开采矿床大幅瘦身存档，并支持老存档载入自动合堆清理。",
+  "entry": "ZedIndustry.dll",
+  "enabled": true
+}

@@ -1,0 +1,140 @@
+{
+  "part_id": "iron_mech",
+  "schema": "ZedNemesisBoss3D/v1",
+  "part_textures": {
+    "torso_fortress": "tex_torso_fortress_iron.png",
+    "legs_hydraulic": "tex_legs_hydraulic_iron.png",
+    "core_fusion": "tex_core_fusion_iron.png",
+    "arm_vulcan": "tex_arm_vulcan_iron.png",
+    "left_swarm": "tex_left_swarm_iron.png"
+  },
+  "node_to_part": {
+    "pelvis_base": "torso_fortress",
+    "torso_hull": "torso_fortress",
+    "leg_L_thigh": "legs_hydraulic",
+    "leg_L_shin": "legs_hydraulic",
+    "leg_L_foot": "legs_hydraulic",
+    "leg_R_thigh": "legs_hydraulic",
+    "leg_R_shin": "legs_hydraulic",
+    "leg_R_foot": "legs_hydraulic",
+    "power_core": "core_fusion",
+    "right_arm_mount": "arm_vulcan",
+    "right_mg_body": "arm_vulcan",
+    "right_mg_barrels": "arm_vulcan",
+    "left_shoulder_gl": "left_swarm"
+  },
+  "nodes": {
+    "pelvis_base": "pelvis_base.tmesh",
+    "torso_hull": "torso_hull.tmesh",
+    "leg_L_thigh": "leg_L_thigh.tmesh",
+    "leg_L_shin": "leg_L_shin.tmesh",
+    "leg_L_foot": "leg_L_foot.tmesh",
+    "leg_R_thigh": "leg_R_thigh.tmesh",
+    "leg_R_shin": "leg_R_shin.tmesh",
+    "leg_R_foot": "leg_R_foot.tmesh",
+    "power_core": "power_core.tmesh",
+    "right_arm_mount": "right_arm_mount.tmesh",
+    "right_mg_body": "right_mg_body.tmesh",
+    "right_mg_barrels": "right_mg_barrels.tmesh",
+    "left_shoulder_gl": "left_shoulder_gl.tmesh"
+  },
+  "joints": {
+    "hip_left": [
+      -0.78,
+      0.0,
+      2.32
+    ],
+    "hip_right": [
+      0.78,
+      0.0,
+      2.32
+    ],
+    "thigh_to_knee": [
+      0.0,
+      0.06,
+      -0.78
+    ],
+    "shin_to_ankle": [
+      0.0,
+      -0.07,
+      -1.1
+    ],
+    "waist_pivot": [
+      0.0,
+      0.0,
+      2.74
+    ],
+    "mg_barrel_pivot": [
+      1.34,
+      -0.8,
+      0.34
+    ]
+  },
+  "stats": {
+    "pelvis_base": {
+      "verts": 3288,
+      "tris": 1096,
+      "bytes": 118384
+    },
+    "torso_hull": {
+      "verts": 5616,
+      "tris": 1872,
+      "bytes": 202192
+    },
+    "leg_L_thigh": {
+      "verts": 2784,
+      "tris": 928,
+      "bytes": 100240
+    },
+    "leg_L_shin": {
+      "verts": 2592,
+      "tris": 864,
+      "bytes": 93328
+    },
+    "leg_L_foot": {
+      "verts": 1608,
+      "tris": 536,
+      "bytes": 57904
+    },
+    "leg_R_thigh": {
+      "verts": 2784,
+      "tris": 928,
+      "bytes": 100240
+    },
+    "leg_R_shin": {
+      "verts": 2592,
+      "tris": 864,
+      "bytes": 93328
+    },
+    "leg_R_foot": {
+      "verts": 1608,
+      "tris": 536,
+      "bytes": 57904
+    },
+    "power_core": {
+      "verts": 2184,
+      "tris": 728,
+      "bytes": 78640
+    },
+    "right_arm_mount": {
+      "verts": 4008,
+      "tris": 1336,
+      "bytes": 144304
+    },
+    "right_mg_body": {
+      "verts": 2028,
+      "tris": 676,
+      "bytes": 73024
+    },
+    "right_mg_barrels": {
+      "verts": 2040,
+      "tris": 680,
+      "bytes": 73456
+    },
+    "left_shoulder_gl": {
+      "verts": 5736,
+      "tris": 1912,
+      "bytes": 206512
+    }
+  }
+}

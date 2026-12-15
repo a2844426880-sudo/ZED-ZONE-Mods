@@ -1,0 +1,44 @@
+{
+  "part_id": "gunship",
+  "schema": "ZedNemesisBoss3D/v1",
+  "rotor_l_pivot_bp": [
+    2.52,
+    -0.18,
+    1.34
+  ],
+  "rotor_r_pivot_bp": [
+    -2.52,
+    -0.18,
+    1.34
+  ],
+  "texture": "tex_gunship_iron.png",
+  "wreck_texture": "tex_gunship_wreck.png",
+  "nodes": {
+    "fuselage": "fuselage.tmesh",
+    "rotor_l": "rotor_l.tmesh",
+    "rotor_r": "rotor_r.tmesh",
+    "wreck": "wreck.tmesh"
+  },
+  "stats": {
+    "fuselage": {
+      "verts": 7188,
+      "tris": 2396,
+      "bytes": 258784
+    },
+    "rotor_l": {
+      "verts": 2856,
+      "tris": 952,
+      "bytes": 102832
+    },
+    "rotor_r": {
+      "verts": 2856,
+      "tris": 952,
+      "bytes": 102832
+    },
+    "wreck": {
+      "verts": 2688,
+      "tris": 896,
+      "bytes": 96784
+    }
+  }
+}

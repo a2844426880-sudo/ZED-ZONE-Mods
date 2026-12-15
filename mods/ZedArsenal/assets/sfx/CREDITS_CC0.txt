@@ -1,0 +1,34 @@
+ZedArsenal v1.7.0 - Firearm & Reload AI SFX Attribution Notes
+=============================================================
+
+All 121 firearm, shell-loading, reload, and bolt-action WAV files (44,100 Hz 16-bit PCM Mono, < 2 MB each) in this directory are original AI-generated studio foley synthesized via Google Flow (Veo 3.1) and layered/mastered with wasteland acoustics (`1.06s - 2.18s` for ballistic gunfire, `0.23s - 1.50s` sculpted energy/rotary/pneumatic signatures for crossover weapons, plus clean mechanical reloads) by 夕宝 for 夕月小朋友:
+
+Batch 1 (v1.2.9):
+- .45 KRISS Vector (sfx_vector_fire.wav, sfx_vector_fire_1..4.wav, sfx_vector_reload.wav, sfx_vector_reload_finish.wav)
+- Benelli M4 Super 90 (sfx_benelli_fire.wav, sfx_benelli_fire_1..4.wav, sfx_benelli_filling.wav, sfx_benelli_reload.wav, sfx_benelli_reload_finish.wav)
+- FN SCAR-H (sfx_scar_fire.wav, sfx_scar_fire_1..4.wav, sfx_scar_reload.wav, sfx_scar_reload_finish.wav)
+- SVD Dragunov (sfx_svd_fire.wav, sfx_svd_fire_1..4.wav, sfx_svd_reload.wav, sfx_svd_reload_finish.wav)
+
+Batch 2 (v1.3.0):
+- FN P90 (sfx_p90_fire.wav, sfx_p90_fire_1..4.wav, sfx_p90_reload.wav, sfx_p90_reload_finish.wav)
+- AA-12 Auto Shotgun (sfx_aa12_fire.wav, sfx_aa12_fire_1..4.wav, sfx_aa12_reload.wav, sfx_aa12_reload_finish.wav)
+- AN-94 Assault Rifle (sfx_an94_fire.wav, sfx_an94_fire_1..4.wav, sfx_an94_reload.wav, sfx_an94_reload_finish.wav)
+- AWM Sniper Rifle (sfx_awm_fire.wav, sfx_awm_fire_1..4.wav, sfx_awm_reload.wav, sfx_awm_reload_finish.wav)
+
+Batch 3 & 4 Finale (v1.4.0):
+- PKM General Purpose Machine Gun (sfx_pkm_fire.wav, sfx_pkm_fire_1..4.wav, sfx_pkm_reload.wav, sfx_pkm_reload_finish.wav)
+- M240B Medium Machine Gun (sfx_m240b_fire.wav, sfx_m240b_fire_1..4.wav, sfx_m240b_reload.wav, sfx_m240b_reload_finish.wav)
+- Barrett M82A1 .50 BMG Anti-Materiel Rifle (sfx_m82_fire.wav, sfx_m82_fire_1..4.wav, sfx_m82_reload.wav, sfx_m82_reload_finish.wav)
+- HK416 Tactical Assault Rifle (sfx_hk416_fire.wav, sfx_hk416_fire_1..4.wav, sfx_hk416_reload.wav, sfx_hk416_reload_finish.wav)
+- Mosin-Nagant M91/30 Bolt-Action Rifle (sfx_mosin_fire.wav, sfx_mosin_fire_1..4.wav, sfx_mosin_filling.wav, sfx_mosin_reload.wav, sfx_mosin_reload_finish.wav)
+- SKS Semi-Automatic Carbine (sfx_sks_fire.wav, sfx_sks_fire_1..4.wav, sfx_sks_filling.wav, sfx_sks_reload.wav, sfx_sks_reload_finish.wav)
+
+Industry Crossover Batch (v1.7.0 · ZedIndustry Soft Link · 20 WAVs):
+- M-99 Gauss Rail Sniper (ind_gauss_fire_01..03.wav, ind_gauss_reload.wav, ind_gauss_reload_end.wav)
+- M134 Vulcan Rotary HMG (ind_vulcan_fire_01..03.wav, ind_vulcan_reload.wav, ind_vulcan_reload_end.wav)
+- AER-12 Pulse Laser Rifle (ind_laser_fire_01..03.wav, ind_laser_reload.wav, ind_laser_reload_end.wav)
+- Corrosive Bio-Acid Projector (ind_acid_fire_01..03.wav, ind_acid_reload.wav, ind_acid_reload_end.wav)
+
+Source & License Status:
+- 100% synthetic AI foley generated on Google AI Ultra / Google Flow (`Veo 3.1`) + local DSP layering from those clean studio stems; zero external recordings, zero background music, and zero spoken speech.
+- Safe for personal gameplay and ZedArsenal mod redistribution.

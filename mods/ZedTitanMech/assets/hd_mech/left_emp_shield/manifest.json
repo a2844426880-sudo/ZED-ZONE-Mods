@@ -1,0 +1,14 @@
+{
+  "part_id": "left_emp_shield",
+  "schema": "ZedTitanHdPart/v1",
+  "filter_mode": "bilinear",
+  "textures": {
+    "wasteland_olive_off": "tex_olive_off.png",
+    "wasteland_olive_on": "tex_olive_off.png",
+    "obsidian_guard_off": "tex_obsidian_off.png",
+    "obsidian_guard_on": "tex_obsidian_off.png"
+  },
+  "nodes": {
+    "left_shoulder_gl": "left_shoulder_gl.tmesh"
+  }
+}

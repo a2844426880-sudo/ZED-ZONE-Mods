@@ -1,0 +1,13 @@
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.bak
+*.bak_*
+*.tmp
+*.log
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini

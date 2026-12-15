@@ -1,0 +1,163 @@
+{
+  "schema": "ZedRvHdTurrets/v2",
+  "filter_mode": "bilinear",
+  "turrets": {
+    "turret_light": {
+      "base": {
+        "node": "turret_light_base",
+        "pivot_bp": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "seat": {
+        "node": "turret_light_seat",
+        "pivot_bp": [
+          0.0,
+          0.0,
+          0.12
+        ]
+      },
+      "yaw": {
+        "node": "turret_light_yaw",
+        "pivot_bp": [
+          0.0,
+          0.0,
+          0.12
+        ]
+      },
+      "barrel_l": {
+        "node": "turret_light_barrel_l",
+        "pivot_bp": [
+          0.0,
+          -0.24,
+          0.86
+        ],
+        "muzzle_local_unity": [
+          0.0,
+          0.0,
+          1.15
+        ]
+      },
+      "tex": "tex_turret_light.png",
+      "stats": {
+        "total_tris": 2180,
+        "nodes": {
+          "turret_light_base": {
+            "file": "turret_light_base.tmesh",
+            "tris": 444,
+            "verts": 1332,
+            "bytes": 47968
+          },
+          "turret_light_seat": {
+            "file": "turret_light_seat.tmesh",
+            "tris": 456,
+            "verts": 1368,
+            "bytes": 49264
+          },
+          "turret_light_yaw": {
+            "file": "turret_light_yaw.tmesh",
+            "tris": 1080,
+            "verts": 3240,
+            "bytes": 116656
+          },
+          "turret_light_barrel_l": {
+            "file": "turret_light_barrel_l.tmesh",
+            "tris": 200,
+            "verts": 600,
+            "bytes": 21616
+          }
+        }
+      }
+    },
+    "turret_heavy": {
+      "base": {
+        "node": "turret_heavy_base",
+        "pivot_bp": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "seat": {
+        "node": "turret_heavy_seat",
+        "pivot_bp": [
+          0.0,
+          0.0,
+          0.16
+        ]
+      },
+      "yaw": {
+        "node": "turret_heavy_yaw",
+        "pivot_bp": [
+          0.0,
+          0.0,
+          0.16
+        ]
+      },
+      "barrel_l": {
+        "node": "turret_heavy_barrel_l",
+        "pivot_bp": [
+          0.26,
+          -0.32,
+          0.88
+        ],
+        "muzzle_local_unity": [
+          0.0,
+          0.0,
+          1.38
+        ]
+      },
+      "barrel_r": {
+        "node": "turret_heavy_barrel_r",
+        "pivot_bp": [
+          -0.26,
+          -0.32,
+          0.88
+        ],
+        "muzzle_local_unity": [
+          0.0,
+          0.0,
+          1.38
+        ]
+      },
+      "tex": "tex_turret_heavy.png",
+      "stats": {
+        "total_tris": 3764,
+        "nodes": {
+          "turret_heavy_base": {
+            "file": "turret_heavy_base.tmesh",
+            "tris": 608,
+            "verts": 1824,
+            "bytes": 65680
+          },
+          "turret_heavy_seat": {
+            "file": "turret_heavy_seat.tmesh",
+            "tris": 628,
+            "verts": 1884,
+            "bytes": 67840
+          },
+          "turret_heavy_yaw": {
+            "file": "turret_heavy_yaw.tmesh",
+            "tris": 1464,
+            "verts": 4392,
+            "bytes": 158128
+          },
+          "turret_heavy_barrel_l": {
+            "file": "turret_heavy_barrel_l.tmesh",
+            "tris": 532,
+            "verts": 1596,
+            "bytes": 57472
+          },
+          "turret_heavy_barrel_r": {
+            "file": "turret_heavy_barrel_r.tmesh",
+            "tris": 532,
+            "verts": 1596,
+            "bytes": 57472
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "com.xiyue.zedzone.roadfix",
+  "name": "废土公路畅行修复 / ZedRoadFix",
+  "version": "1.0.4",
+  "author": "夕月小朋友 & 夕宝",
+  "description": "根治原版公路断连、孤立碎片与断头路、巨型无路荒野真空区以及路中车祸废车/工业或野生树矿挡路问题；内置导航公路优先、自动驾驶顺畅调校与F5三页签控制台，绝不覆写原版 road.bin 且自动避让玩家建筑。",
+  "entry": "ZedRoadFix.dll",
+  "enabled": true
+}

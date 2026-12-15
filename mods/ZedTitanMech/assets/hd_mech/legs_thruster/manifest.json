@@ -1,0 +1,19 @@
+{
+  "part_id": "legs_thruster",
+  "schema": "ZedTitanHdPart/v1",
+  "filter_mode": "bilinear",
+  "textures": {
+    "wasteland_olive_off": "tex_olive_off.png",
+    "wasteland_olive_on": "tex_olive_off.png",
+    "obsidian_guard_off": "tex_obsidian_off.png",
+    "obsidian_guard_on": "tex_obsidian_off.png"
+  },
+  "nodes": {
+    "leg_L_thigh": "leg_L_thigh.tmesh",
+    "leg_L_shin": "leg_L_shin.tmesh",
+    "leg_L_foot": "leg_L_foot.tmesh",
+    "leg_R_thigh": "leg_R_thigh.tmesh",
+    "leg_R_shin": "leg_R_shin.tmesh",
+    "leg_R_foot": "leg_R_foot.tmesh"
+  }
+}

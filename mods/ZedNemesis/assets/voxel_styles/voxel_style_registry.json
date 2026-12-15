@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "voxelSizeMeters": 0.5,
+  "voxelsPerTile": 2,
+  "voxelsPerFloor": 6,
+  "slotSizePx": 128,
+  "ppu": 32,
+  "uninstallSafetyPolicy": "所有写盘地形统一落盘至 vanillaFallbackMaterial (2=Stone, 3=Metal, 4=Glass)，风格 ID 仅记录在模组独立样式账本中，卸载后零坏档保留原版体素形态。",
+  "futureBlueprintShopSupport": true,
+  "styles": [
+    {
+      "styleId": 1,
+      "code": "iron_cmd_armor",
+      "factionId": "iron_order",
+      "displayName": "钢铁秩序 · 指挥重甲钢壁",
+      "unlockBlueprintId": "bp_iron_cmd_armor",
+      "requiredReputation": 200,
+      "vanillaFallbackMaterial": 3,
+      "vanillaFallbackName": "Metal(3)",
+      "slots": {
+        "facade_base": "iron_order/iron_cmd_armor_facade_base.png",
+        "facade_mid": "iron_order/iron_cmd_armor_facade_mid.png",
+        "facade_top": "iron_order/iron_cmd_armor_facade_top.png",
+        "floor_top": "iron_order/iron_cmd_armor_floor_top.png",
+        "roof_top": "iron_order/iron_cmd_armor_roof_top.png",
+        "hud_icon": "iron_order/iron_cmd_armor_hud_icon.png"
+      }
+    },
+    {
+      "styleId": 2,
+      "code": "iron_barracks_olive",
+      "factionId": "iron_order",
+      "displayName": "钢铁秩序 · 军灰绿营房壁",
+      "unlockBlueprintId": "bp_iron_barracks_olive",
+      "requiredReputation": 100,
+      "vanillaFallbackMaterial": 3,
+      "vanillaFallbackName": "Metal(3)",
+      "slots": {
+        "facade_base": "iron_order/iron_barracks_olive_facade_base.png",
+        "facade_mid": "iron_order/iron_barracks_olive_facade_mid.png",
+        "facade_top": "iron_order/iron_barracks_olive_facade_top.png",
+        "floor_top": "iron_order/iron_barracks_olive_floor_top.png",
+        "roof_top": "iron_order/iron_barracks_olive_roof_top.png",
+        "hud_icon": "iron_order/iron_barracks_olive_hud_icon.png"
+      }
+    },
+    {
+      "styleId": 3,
+      "code": "iron_med_sterile",
+      "factionId": "iron_order",
+      "displayName": "钢铁秩序 · 野战冷白无菌壁",
+      "unlockBlueprintId": "bp_iron_med_sterile",
+      "requiredReputation": 150,
+      "vanillaFallbackMaterial": 2,
+      "vanillaFallbackName": "Stone(2)",
+      "slots": {
+        "facade_base": "iron_order/iron_med_sterile_facade_base.png",
+        "facade_mid": "iron_order/iron_med_sterile_facade_mid.png",
+        "facade_top": "iron_order/iron_med_sterile_facade_top.png",
+        "floor_top": "iron_order/iron_med_sterile_floor_top.png",
+        "roof_top": "iron_order/iron_med_sterile_roof_top.png",
+        "hud_icon": "iron_order/iron_med_sterile_hud_icon.png"
+      }
+    },
+    {
+      "styleId": 4,
+      "code": "iron_hangar_corrugated",
+      "factionId": "iron_order",
+      "displayName": "钢铁秩序 · 重工波纹机库钢",
+      "unlockBlueprintId": "bp_iron_hangar_corrugated",
+      "requiredReputation": 250,
+      "vanillaFallbackMaterial": 3,
+      "vanillaFallbackName": "Metal(3)",
+      "slots": {
+        "facade_base": "iron_order/iron_hangar_corrugated_facade_base.png",
+        "facade_mid": "iron_order/iron_hangar_corrugated_facade_mid.png",
+        "facade_top": "iron_order/iron_hangar_corrugated_facade_top.png",
+        "floor_top": "iron_order/iron_hangar_corrugated_floor_top.png",
+        "roof_top": "iron_order/iron_hangar_corrugated_roof_top.png",
+        "hud_icon": "iron_order/iron_hangar_corrugated_hud_icon.png"
+      }
+    },
+    {
+      "styleId": 5,
+      "code": "iron_bunker_concrete",
+      "factionId": "iron_order",
+      "displayName": "钢铁秩序 · 防爆配筋混凝土",
+      "unlockBlueprintId": "bp_iron_bunker_concrete",
+      "requiredReputation": 100,
+      "vanillaFallbackMaterial": 2,
+      "vanillaFallbackName": "Stone(2)",
+      "slots": {
+        "facade_base": "iron_order/iron_bunker_concrete_facade_base.png",
+        "facade_mid": "iron_order/iron_bunker_concrete_facade_mid.png",
+        "facade_top": "iron_order/iron_bunker_concrete_facade_top.png",
+        "floor_top": "iron_order/iron_bunker_concrete_floor_top.png",
+        "roof_top": "iron_order/iron_bunker_concrete_roof_top.png",
+        "hud_icon": "iron_order/iron_bunker_concrete_hud_icon.png"
+      }
+    },
+    {
+      "styleId": 6,
+      "code": "iron_catwalk_grate",
+      "factionId": "iron_order",
+      "displayName": "钢铁秩序 · 钢格栅天桥楼梯",
+      "unlockBlueprintId": "bp_iron_catwalk_grate",
+      "requiredReputation": 150,
+      "vanillaFallbackMaterial": 3,
+      "vanillaFallbackName": "Metal(3)",
+      "slots": {
+        "facade_base": "iron_order/iron_catwalk_grate_facade_base.png",
+        "facade_mid": "iron_order/iron_catwalk_grate_facade_mid.png",
+        "facade_top": "iron_order/iron_catwalk_grate_facade_top.png",
+        "floor_top": "iron_order/iron_catwalk_grate_floor_top.png",
+        "roof_top": "iron_order/iron_catwalk_grate_roof_top.png",
+        "hud_icon": "iron_order/iron_catwalk_grate_hud_icon.png"
+      }
+    },
+    {
+      "styleId": 7,
+      "code": "iron_bulletproof_glass",
+      "factionId": "iron_order",
+      "displayName": "钢铁秩序 · 重型框式防弹玻璃",
+      "unlockBlueprintId": "bp_iron_bulletproof_glass",
+      "requiredReputation": 300,
+      "vanillaFallbackMaterial": 4,
+      "vanillaFallbackName": "Glass(4)",
+      "slots": {
+        "facade_base": "iron_order/iron_bulletproof_glass_facade_base.png",
+        "facade_mid": "iron_order/iron_bulletproof_glass_facade_mid.png",
+        "facade_top": "iron_order/iron_bulletproof_glass_facade_top.png",
+        "floor_top": "iron_order/iron_bulletproof_glass_floor_top.png",
+        "roof_top": "iron_order/iron_bulletproof_glass_roof_top.png",
+        "hud_icon": "iron_order/iron_bulletproof_glass_hud_icon.png"
+      }
+    }
+  ]
+}

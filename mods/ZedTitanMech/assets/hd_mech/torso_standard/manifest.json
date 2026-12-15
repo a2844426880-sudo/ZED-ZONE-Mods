@@ -1,0 +1,15 @@
+{
+  "part_id": "torso_standard",
+  "schema": "ZedTitanHdPart/v1",
+  "filter_mode": "bilinear",
+  "textures": {
+    "wasteland_olive_off": "tex_olive_off.png",
+    "wasteland_olive_on": "tex_olive_on.png",
+    "obsidian_guard_off": "tex_obsidian_off.png",
+    "obsidian_guard_on": "tex_obsidian_on.png"
+  },
+  "nodes": {
+    "pelvis_base": "pelvis_base.tmesh",
+    "torso_hull": "torso_hull.tmesh"
+  }
+}

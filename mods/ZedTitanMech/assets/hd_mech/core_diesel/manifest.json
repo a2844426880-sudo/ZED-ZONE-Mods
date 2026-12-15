@@ -1,0 +1,14 @@
+{
+  "part_id": "core_diesel",
+  "schema": "ZedTitanHdPart/v1",
+  "filter_mode": "bilinear",
+  "textures": {
+    "wasteland_olive_off": "tex_olive_off.png",
+    "wasteland_olive_on": "tex_olive_off.png",
+    "obsidian_guard_off": "tex_obsidian_off.png",
+    "obsidian_guard_on": "tex_obsidian_off.png"
+  },
+  "nodes": {
+    "power_core": "power_core.tmesh"
+  }
+}

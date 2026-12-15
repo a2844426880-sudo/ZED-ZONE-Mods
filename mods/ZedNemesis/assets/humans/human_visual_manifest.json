@@ -1,0 +1,96 @@
+{
+  "schema": "ZedNemesisHumanVisuals/v1",
+  "roles": {
+    "iron_commando": {
+      "cloth": "cloth_iron_tactical.png",
+      "hat": "hat_iron_commando.png",
+      "mask": "mask_iron_visor.png",
+      "bag": "bag_iron_tactical.png",
+      "cloak": "cloak_iron_recon.png"
+    },
+    "iron_sniper": {
+      "cloth": "cloth_iron_tactical.png",
+      "hat": "hat_iron_sniper.png",
+      "mask": "mask_iron_visor.png",
+      "bag": "bag_iron_tactical.png",
+      "cloak": "cloak_iron_recon.png"
+    },
+    "iron_emp_eng": {
+      "cloth": "cloth_iron_tactical.png",
+      "hat": "hat_iron_commando.png",
+      "mask": "mask_iron_visor.png",
+      "bag": "bag_iron_dronehive.png",
+      "cloak": null
+    },
+    "iron_juggernaut": {
+      "cloth": "cloth_iron_heavy.png",
+      "hat": "hat_iron_juggernaut.png",
+      "mask": "mask_iron_visor.png",
+      "bag": "bag_iron_ammopack.png",
+      "cloak": null
+    },
+    "iron_shield_trooper": {
+      "cloth": "cloth_iron_heavy.png",
+      "hat": "hat_iron_shield.png",
+      "mask": "mask_iron_blast.png",
+      "bag": "bag_iron_shieldpack.png",
+      "cloak": null
+    },
+    "iron_grenadier": {
+      "cloth": "cloth_iron_grenadier.png",
+      "hat": "hat_iron_grenadier.png",
+      "mask": "mask_iron_blast.png",
+      "bag": "bag_iron_grenadier.png",
+      "cloak": null
+    },
+    "iron_commander_boss": {
+      "cloth": "cloth_iron_commander.png",
+      "hat": "hat_iron_commander.png",
+      "mask": "mask_iron_blast.png",
+      "bag": "bag_iron_commander.png",
+      "cloak": "cloak_iron_commander.png"
+    },
+    "merc_assaulter": {
+      "cloth": "cloth_merc_pmc.png",
+      "hat": "hat_merc_nvg.png",
+      "mask": "mask_merc_skull.png",
+      "bag": "bag_merc_stealth.png",
+      "cloak": "cloak_merc_cape.png"
+    },
+    "merc_marksman": {
+      "cloth": "cloth_merc_pmc.png",
+      "hat": "hat_merc_hood.png",
+      "mask": "mask_merc_skull.png",
+      "bag": "bag_merc_stealth.png",
+      "cloak": "cloak_merc_cape.png"
+    },
+    "merc_medic": {
+      "cloth": "cloth_merc_medic.png",
+      "hat": "hat_merc_medic.png",
+      "mask": "mask_merc_skull.png",
+      "bag": "bag_merc_medic.png",
+      "cloak": "cloak_merc_cape.png"
+    },
+    "raider_welder": {
+      "cloth": "cloth_raider_welder.png",
+      "hat": "hat_raider_welder.png",
+      "mask": "mask_raider_cage.png",
+      "bag": "bag_raider_thermite.png",
+      "cloak": null
+    },
+    "raider_breacher": {
+      "cloth": "cloth_raider_punk.png",
+      "hat": "hat_raider_mohawk.png",
+      "mask": "mask_raider_cage.png",
+      "bag": "bag_raider_scrap.png",
+      "cloak": "cloak_raider_poncho.png"
+    },
+    "raider_marksman": {
+      "cloth": "cloth_raider_punk.png",
+      "hat": "hat_raider_goggle.png",
+      "mask": "mask_raider_cage.png",
+      "bag": "bag_raider_scrap.png",
+      "cloak": "cloak_raider_poncho.png"
+    }
+  }
+}

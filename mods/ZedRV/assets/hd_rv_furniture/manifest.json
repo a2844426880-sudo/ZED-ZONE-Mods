@@ -1,0 +1,290 @@
+{
+  "schema": "ZedRvHdFurniture/v2",
+  "atlas": "tex_furn_atlas.png",
+  "filter_mode": "bilinear",
+  "pivots_bp": {
+    "furn_roof_searchlight_head": [
+      0.0,
+      0.0,
+      0.42
+    ]
+  },
+  "items": [
+    {
+      "id": 889910,
+      "key": "folding_bed",
+      "name": "折叠壁床",
+      "halfX": 0.67,
+      "halfY": 0.33,
+      "h": 0.76,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_folding_bed"
+      ]
+    },
+    {
+      "id": 889911,
+      "key": "dinette_sofabed",
+      "name": "卡座沙发床",
+      "halfX": 0.67,
+      "halfY": 0.36,
+      "h": 0.76,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_dinette_sofabed"
+      ]
+    },
+    {
+      "id": 889912,
+      "key": "compact_bunk",
+      "name": "紧凑上下铺",
+      "halfX": 0.67,
+      "halfY": 0.34,
+      "h": 1.18,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_compact_bunk",
+        "furn_compact_bunk_cover_low",
+        "furn_compact_bunk_cover_up"
+      ]
+    },
+    {
+      "id": 889913,
+      "key": "mini_kitchenette",
+      "name": "一体迷你灶台",
+      "halfX": 0.44,
+      "halfY": 0.27,
+      "h": 0.74,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_mini_kitchenette"
+      ]
+    },
+    {
+      "id": 889914,
+      "key": "mini_fridge",
+      "name": "车载迷你冰箱",
+      "halfX": 0.28,
+      "halfY": 0.26,
+      "h": 0.88,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_mini_fridge"
+      ]
+    },
+    {
+      "id": 889915,
+      "key": "water_purifier",
+      "name": "雨水净水过滤",
+      "halfX": 0.26,
+      "halfY": 0.24,
+      "h": 0.78,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_water_purifier"
+      ]
+    },
+    {
+      "id": 889916,
+      "key": "woven_rug",
+      "name": "温馨编织地毯",
+      "halfX": 0.58,
+      "halfY": 0.38,
+      "h": 0.025,
+      "crossable": true,
+      "allow_roof": false,
+      "nodes": [
+        "furn_woven_rug"
+      ]
+    },
+    {
+      "id": 889917,
+      "key": "succulent_pot",
+      "name": "小多肉盆栽",
+      "halfX": 0.15,
+      "halfY": 0.15,
+      "h": 0.34,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_succulent_pot"
+      ]
+    },
+    {
+      "id": 889918,
+      "key": "wall_locker",
+      "name": "壁挂储物吊柜",
+      "halfX": 0.46,
+      "halfY": 0.18,
+      "h": 0.88,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_wall_locker"
+      ]
+    },
+    {
+      "id": 889919,
+      "key": "gun_cabinet",
+      "name": "立式战术枪柜",
+      "halfX": 0.38,
+      "halfY": 0.22,
+      "h": 1.12,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_gun_cabinet"
+      ]
+    },
+    {
+      "id": 889920,
+      "key": "folding_workbench",
+      "name": "折叠精密工台",
+      "halfX": 0.44,
+      "halfY": 0.27,
+      "h": 0.78,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_folding_workbench"
+      ]
+    },
+    {
+      "id": 889921,
+      "key": "inverter_cabinet",
+      "name": "壁挂逆变电柜",
+      "halfX": 0.28,
+      "halfY": 0.2,
+      "h": 0.86,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_inverter_cabinet"
+      ]
+    },
+    {
+      "id": 889922,
+      "key": "mini_hvac",
+      "name": "迷你冷暖空调",
+      "halfX": 0.39,
+      "halfY": 0.17,
+      "h": 0.84,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_mini_hvac"
+      ]
+    },
+    {
+      "id": 889923,
+      "key": "amber_sconce",
+      "name": "暖光复古壁灯",
+      "halfX": 0.15,
+      "halfY": 0.15,
+      "h": 0.42,
+      "crossable": false,
+      "allow_roof": false,
+      "nodes": [
+        "furn_amber_sconce"
+      ]
+    },
+    {
+      "id": 889924,
+      "key": "roof_sandbag",
+      "name": "战术沙袋矮墙",
+      "halfX": 0.45,
+      "halfY": 0.19,
+      "h": 0.42,
+      "crossable": false,
+      "allow_roof": true,
+      "nodes": [
+        "furn_roof_sandbag"
+      ]
+    },
+    {
+      "id": 889925,
+      "key": "roof_searchlight",
+      "name": "折叠战术探照",
+      "halfX": 0.24,
+      "halfY": 0.24,
+      "h": 0.64,
+      "crossable": false,
+      "allow_roof": true,
+      "nodes": [
+        "furn_roof_searchlight_base",
+        "furn_roof_searchlight_head"
+      ]
+    },
+    {
+      "id": 889926,
+      "key": "nordic_rug",
+      "name": "北欧菱格大地毯",
+      "halfX": 0.66,
+      "halfY": 0.44,
+      "h": 0.028,
+      "crossable": true,
+      "allow_roof": false,
+      "nodes": [
+        "furn_nordic_rug"
+      ]
+    },
+    {
+      "id": 889927,
+      "key": "persian_rug",
+      "name": "波斯复古红金毯",
+      "halfX": 0.62,
+      "halfY": 0.41,
+      "h": 0.024,
+      "crossable": true,
+      "allow_roof": false,
+      "nodes": [
+        "furn_persian_rug"
+      ]
+    },
+    {
+      "id": 889928,
+      "key": "round_jute_rug",
+      "name": "森系圆编麻绳毯",
+      "halfX": 0.49,
+      "halfY": 0.49,
+      "h": 0.024,
+      "crossable": true,
+      "allow_roof": false,
+      "nodes": [
+        "furn_round_jute_rug"
+      ]
+    },
+    {
+      "id": 889929,
+      "key": "corridor_runner_rug",
+      "name": "暖棕条纹走廊毯",
+      "halfX": 0.71,
+      "halfY": 0.25,
+      "h": 0.022,
+      "crossable": true,
+      "allow_roof": false,
+      "nodes": [
+        "furn_corridor_runner_rug"
+      ]
+    },
+    {
+      "id": 889930,
+      "key": "plush_fur_rug",
+      "name": "雪夜暖白毛绒毯",
+      "halfX": 0.52,
+      "halfY": 0.38,
+      "h": 0.032,
+      "crossable": true,
+      "allow_roof": false,
+      "nodes": [
+        "furn_plush_fur_rug"
+      ]
+    }
+  ]
+}

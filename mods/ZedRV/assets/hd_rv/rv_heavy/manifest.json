@@ -1,0 +1,176 @@
+{
+  "model_id": "rv_heavy",
+  "kind": "heavy",
+  "schema": "ZedRvHdModel/v2",
+  "filter_mode": "bilinear",
+  "textures": {
+    "default_off": "tex_default_off.png",
+    "default_on": "tex_default_on.png",
+    "paint_mask": "tex_paint_mask.png"
+  },
+  "pivots_bp": {
+    "wheel_fl": [
+      1.07,
+      -2.42,
+      0.415
+    ],
+    "wheel_fr": [
+      -1.07,
+      -2.42,
+      0.415
+    ],
+    "wheel_rl": [
+      1.11,
+      1.24,
+      0.415
+    ],
+    "wheel_rr": [
+      -1.11,
+      1.24,
+      0.415
+    ],
+    "door_right": [
+      -1.190000057220459,
+      -0.75,
+      0.8799999952316284
+    ],
+    "shutters_door": [
+      -1.190000057220459,
+      -0.75,
+      0.8799999952316284
+    ]
+  },
+  "wheels": [
+    {
+      "node": "wheel_fl",
+      "steerable": true,
+      "radius": 0.415
+    },
+    {
+      "node": "wheel_fr",
+      "steerable": true,
+      "radius": 0.415
+    },
+    {
+      "node": "wheel_rl",
+      "steerable": false,
+      "radius": 0.415
+    },
+    {
+      "node": "wheel_rr",
+      "steerable": false,
+      "radius": 0.415
+    }
+  ],
+  "cabin": {
+    "has_slideout": true,
+    "slideout_travel_x": 0.92,
+    "jacks_drop_z": -0.19,
+    "main_bounds_bp": {
+      "xmin": -1.11,
+      "xmax": 1.11,
+      "ymin": -1.56,
+      "ymax": 1.72,
+      "floor_z": 0.885
+    },
+    "slideout_left_bounds_bp": {
+      "xmin": 1.11,
+      "xmax": 2.09,
+      "ymin": -0.36,
+      "ymax": 1.2,
+      "floor_z": 0.88
+    },
+    "slideout_right_bounds_bp": {
+      "xmin": -2.09,
+      "xmax": -1.11,
+      "ymin": -0.36,
+      "ymax": 1.2,
+      "floor_z": 0.88
+    },
+    "roof_deck_bounds_bp": {
+      "xmin": -1.08,
+      "xmax": 1.08,
+      "ymin": -1.5,
+      "ymax": 3.16,
+      "floor_z": 1.9
+    },
+    "door_bp": {
+      "hinge": [
+        -1.19,
+        -0.75,
+        0.88
+      ],
+      "inside": [
+        -0.82,
+        -1.06,
+        0.885
+      ],
+      "outside": [
+        -1.62,
+        -1.06,
+        0.05
+      ]
+    },
+    "cab_passage_bp": [
+      0.0,
+      -1.54,
+      0.885
+    ],
+    "ladder_bp": {
+      "anchor": [
+        -1.15,
+        2.64,
+        0.45
+      ],
+      "roof_entry": [
+        -0.68,
+        2.55,
+        1.9
+      ]
+    },
+    "terminal_bp": [
+      0.98,
+      -1.06,
+      1.08
+    ]
+  },
+  "nodes": {
+    "wheel_fl": "wheel_fl.tmesh",
+    "wheel_fr": "wheel_fr.tmesh",
+    "wheel_rl": "wheel_rl.tmesh",
+    "wheel_rr": "wheel_rr.tmesh",
+    "chassis": "chassis.tmesh",
+    "cab": "cab.tmesh",
+    "cabin_floor": "cabin_floor.tmesh",
+    "wall_front": "wall_front.tmesh",
+    "wall_back": "wall_back.tmesh",
+    "wall_left_front": "wall_left_front.tmesh",
+    "wall_left_back": "wall_left_back.tmesh",
+    "wall_right_front": "wall_right_front.tmesh",
+    "wall_right_back": "wall_right_back.tmesh",
+    "door_right": "door_right.tmesh",
+    "slideout_left_floor": "slideout_left_floor.tmesh",
+    "slideout_left_wall_front": "slideout_left_wall_front.tmesh",
+    "slideout_left_wall_back": "slideout_left_wall_back.tmesh",
+    "slideout_left_wall_outer": "slideout_left_wall_outer.tmesh",
+    "slideout_left_roof": "slideout_left_roof.tmesh",
+    "slideout_right_floor": "slideout_right_floor.tmesh",
+    "slideout_right_wall_front": "slideout_right_wall_front.tmesh",
+    "slideout_right_wall_back": "slideout_right_wall_back.tmesh",
+    "slideout_right_wall_outer": "slideout_right_wall_outer.tmesh",
+    "slideout_right_roof": "slideout_right_roof.tmesh",
+    "jacks_ext": "jacks_ext.tmesh",
+    "rear_deck": "rear_deck.tmesh",
+    "roof": "roof.tmesh",
+    "bullbar": "bullbar.tmesh",
+    "spikes": "spikes.tmesh",
+    "armor": "armor.tmesh",
+    "shutters_sl": "shutters_sl.tmesh",
+    "shutters_sr": "shutters_sr.tmesh",
+    "shutters": "shutters.tmesh",
+    "shutters_door": "shutters_door.tmesh",
+    "solar": "solar.tmesh",
+    "awning": "awning.tmesh",
+    "railings": "railings.tmesh"
+  }
+}
